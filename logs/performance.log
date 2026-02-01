@@ -1,0 +1,1 @@
+{"timestamp": "2026-02-01T15:53:06.206946", "event": "retraining_triggered", "data": {"timestamp": "2026-02-01T15:53:05.866379", "sample_count": 15, "current_accuracy": 0.4, "threshold": 0.8, "min_samples": 10, "action": "retraining_triggered", "job_id": 1, "message": "Accuracy 40.00% below threshold 80%"}}
